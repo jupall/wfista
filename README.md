@@ -8,10 +8,10 @@ variational inference.
 ## Introduction:
 Gaussian variational inference (VI) approximates a target $\pi \propto \mathrm{exp}(-V)$ by the
 Gaussian $\mu$ that minimizes $F(\mu) = \mathbb{E}_\mu[V] - \mathrm{Ent}(\mu)$, a composite
-problem over the Bures–Wasserstein space [1]. The paper lifts this problem to the space of affine
-transport maps, where accelerated proximal gradient methods [2, 3] apply. Its **BW-FISTA**
-handles the entropy with an exact proximal step, improving over the forward-backward method
-**FB-GVI** [1] both with deterministic and stochastic oracles.
+problem over the Bures–Wasserstein space [1]. Our work lifts this problem to the space of affine
+transport maps, where accelerated proximal gradient methods [2, 3] apply. Our `W-FISTA` algorithm 
+specialized to the Bures-Wasserstein space, `BW-FISTA`, handles the entropy with an exact proximal step, 
+improving over the forward-backward method `FB-GVI` [1] both with deterministic and stochastic oracles.
 
 This repository contains:
 - `BW-FISTA` and `FB-GVI` for Gaussian VI, batched over runs, with exact or batch gradients;

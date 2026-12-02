@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.tmp
+# restart state of a run (tasks and blocks); results/ ships only the outputs
+results/*/cache/
+results/*/blocks/

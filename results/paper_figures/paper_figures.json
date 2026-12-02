@@ -1,0 +1,212 @@
+{
+  "quadratic_deterministic": {
+    "run": "results/quadratic_det_full",
+    "sources": {
+      "bw-fista": "results/quadratic_det_full",
+      "fb-gvi": "results/quadratic_det_full"
+    },
+    "labels": {
+      "bw-fista": "BW-FISTA",
+      "fb-gvi": "FB-GVI"
+    },
+    "checks": {
+      "bw-fista": {
+        "n": 27,
+        "ok": true,
+        "max_rel_above_resolution": 0.0,
+        "k_at_max": 1930,
+        "tolerance_at_max": 1.0082709394888524e-06
+      },
+      "fb-gvi": {
+        "n": 30,
+        "ok": true,
+        "max_rel_above_resolution": 0.0,
+        "k_at_max": 100000,
+        "tolerance_at_max": 2.320446049250313e-05
+      }
+    },
+    "k_end": 100000,
+    "ylim_bottom": 1e-20,
+    "legend_covers": {
+      "det": {
+        "ncols": 1,
+        "covers": {
+          "trajectory": 0.0
+        }
+      }
+    },
+    "files": [
+      "quadratic_deterministic_last_only.pdf",
+      "quadratic_deterministic_last_only.png"
+    ]
+  },
+  "quadratic_stochastic": {
+    "run": "results/quadratic_stoch_full",
+    "sources": {
+      "bw-fista": "results/quadratic_stoch_full",
+      "fb-gvi": "results/quadratic_stoch_full"
+    },
+    "labels": {
+      "bw-fista": "BW-FISTA",
+      "fb-gvi": "FB-GVI"
+    },
+    "xlim": [
+      10,
+      100000
+    ],
+    "ylim": [
+      1e-05,
+      30.0
+    ],
+    "legend_covers": {
+      "m1": {
+        "ncols": 1,
+        "covers": {
+          "exact": 0.0,
+          "theory": 0.0,
+          "tuned": 0.0
+        }
+      },
+      "m10": {
+        "ncols": 1,
+        "covers": {
+          "exact": 0.0,
+          "theory": 0.0,
+          "tuned": 0.0
+        }
+      },
+      "m100": {
+        "ncols": 1,
+        "covers": {
+          "exact": 0.0,
+          "theory": 0.0,
+          "tuned": 0.0
+        }
+      },
+      "m1000": {
+        "ncols": 1,
+        "covers": {
+          "exact": 0.0,
+          "theory": 0.0,
+          "tuned": 0.0
+        }
+      }
+    },
+    "extra_decades_for_legend": 0,
+    "files": [
+      "quadratic_stochastic_last_m1.pdf",
+      "quadratic_stochastic_last_m1.png",
+      "quadratic_stochastic_last_m10.pdf",
+      "quadratic_stochastic_last_m10.png",
+      "quadratic_stochastic_last_m100.pdf",
+      "quadratic_stochastic_last_m100.png",
+      "quadratic_stochastic_last_m1000.pdf",
+      "quadratic_stochastic_last_m1000.png"
+    ]
+  },
+  "logistic_deterministic": {
+    "run": "results/logistic_det_full",
+    "sources": {
+      "bw-fista": "results/logistic_det_full",
+      "fb-gvi": "results/logistic_det_full"
+    },
+    "labels": {
+      "bw-fista": "BW-FISTA",
+      "fb-gvi": "FB-GVI"
+    },
+    "checks": {
+      "bw-fista": {
+        "n": 28,
+        "ok": true,
+        "max_rel_above_resolution": 1.1943585732768929e-05,
+        "k_at_max": 100000,
+        "tolerance_at_max": 2.320446049250313e-05
+      },
+      "fb-gvi": {
+        "n": 30,
+        "ok": true,
+        "max_rel_above_resolution": 4.6507955348742556e-11,
+        "k_at_max": 100000,
+        "tolerance_at_max": 2.320446049250313e-05
+      }
+    },
+    "k_end": 100000,
+    "ylim_bottom": 1e-16,
+    "legend_covers": {
+      "det": {
+        "ncols": 1,
+        "covers": {
+          "trajectory": 0.0
+        }
+      }
+    },
+    "files": [
+      "logistic_deterministic_last_only.pdf",
+      "logistic_deterministic_last_only.png"
+    ]
+  },
+  "logistic_stochastic": {
+    "run": "results/logistic_stoch_full",
+    "sources": {
+      "bw-fista": "results/logistic_stoch_full",
+      "fb-gvi": "results/logistic_stoch_full"
+    },
+    "labels": {
+      "bw-fista": "BW-FISTA",
+      "fb-gvi": "FB-GVI"
+    },
+    "xlim": [
+      10,
+      100000
+    ],
+    "ylim": [
+      0.0001,
+      30.0
+    ],
+    "legend_covers": {
+      "m1": {
+        "ncols": 1,
+        "covers": {
+          "exact": 0.0,
+          "theory": 0.0,
+          "tuned": 0.0
+        }
+      },
+      "m10": {
+        "ncols": 1,
+        "covers": {
+          "exact": 0.0,
+          "theory": 0.0,
+          "tuned": 0.0
+        }
+      },
+      "m100": {
+        "ncols": 1,
+        "covers": {
+          "exact": 0.0,
+          "theory": 0.0,
+          "tuned": 0.0
+        }
+      },
+      "m1000": {
+        "ncols": 1,
+        "covers": {
+          "exact": 0.0,
+          "theory": 0.0,
+          "tuned": 0.0
+        }
+      }
+    },
+    "extra_decades_for_legend": 0,
+    "files": [
+      "logistic_stochastic_last_m1.pdf",
+      "logistic_stochastic_last_m1.png",
+      "logistic_stochastic_last_m10.pdf",
+      "logistic_stochastic_last_m10.png",
+      "logistic_stochastic_last_m100.pdf",
+      "logistic_stochastic_last_m100.png",
+      "logistic_stochastic_last_m1000.pdf",
+      "logistic_stochastic_last_m1000.png"
+    ]
+  }
+}

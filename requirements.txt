@@ -1,0 +1,7 @@
+# Python >= 3.10 (tested with 3.13.5). Pure numpy/scipy, float64, CPU.
+numpy>=1.23        # tested 2.1.3
+scipy>=1.9         # tested 1.15.3 (linprog "highs", expit)
+matplotlib>=3.6    # tested 3.10.0 (legend ncols)
+# tests only
+pytest>=7.0        # tested 8.3.4
+mpmath>=1.2        # tested 1.3.0 (high-precision references)

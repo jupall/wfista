@@ -19,12 +19,12 @@ This repository contains:
 - the paper's runs and panels, rerun with one command.
 
 ## The paper's guarantees:
-The code checks BW-FISTA against the paper's two theorems, called *Thm A* and *Thm B* here. They
+The code checks `BW-FISTA` against the paper's two theorems, called *Thm A* and *Thm B* here. They
 hold for a potential $V$ that is $L$-smooth and $\ell$-strongly convex. Consider
 $\mu_0 = \mathcal{N}(0, I)$, a minimizer $\mu^\star$, $R = W_2(\mu_0, \mu^\star)$ and $q = \ell h$,
 then:
 
-- **Thm A**, the deterministic W-FISTA guarantee: with exact gradients and a step
+- **Thm A**, the deterministic `W-FISTA` guarantee: with exact gradients and a step
   $0 < h \le 1/L$, for every $k \ge 1$,
 
   $$F(\mu_k) - F(\mu^\star) \le \frac{8R^2}{h(k+1)^2} \mathrm{exp}\left(-\frac{k+1}{2}\sqrt{q}\right).$$
@@ -65,7 +65,7 @@ $m = 1, 10, 100$ or $1000$ samples. For each $m$ and each of 15 horizons $K$ fro
 a run is a fresh $K$-iteration run from $\mu_0$, and only its last iterate counts. The step size
 is tuned on a log grid, by the mean last-iterate gap over 8 seeds; the tuned step and the theory
 step are then evaluated on 16 held-out seeds and checked against every guarantee whose conditions
-they meet: Thm A or Thm B for BW-FISTA, and those of [1] for FB-GVI. On the quadratic, the
+they meet: Thm A or Thm B for `BW-FISTA`, and those of [1] for `FB-GVI`. On the quadratic, the
 BW-FISTA checks also bound the squared distance $\lVert T_K - T^\star \rVert^2$ by $2/\ell$ times
 the bound on the gap, which follows from strong convexity.
 

@@ -27,17 +27,13 @@ then:
 - **Thm A**, the deterministic W-FISTA guarantee: with exact gradients and a step
   $0 < h \le 1/L$, for every $k \ge 1$,
 
-  $$
-  F(\mu_k) - F(\mu^\star) \le \frac{8R^2}{h(k+1)^2} \mathrm{exp}\left(-\frac{k+1}{2}\sqrt{q}\right).
-  $$
+  $$F(\mu_k) - F(\mu^\star) \le \frac{8R^2}{h(k+1)^2} \mathrm{exp}\left(-\frac{k+1}{2}\sqrt{q}\right).$$
 
 - **Thm B**, the stochastic W-FISTA guarantee: with an unbiased gradient oracle whose variance
   at $T$ is at most $\sigma^2 \zeta(T)^2$, and a step $0 < h \le 1/(2L)$ such that
   $h \le 1/(2\sigma k^{3/2})$, or $\ell > 0$ and $h \le \ell^3/(64\sigma^4)$, for every $k \ge 1$,
 
-  $$
-  \mathbb{E}[F(\mu_k) - F(\mu^\star)] \le \frac{8R^2}{h(k+1)^2} \mathrm{exp}\left(-\frac{k+1}{2}\sqrt{q}\right) + 2\bar{\sigma}^2 h \min\lbrace k, q^{-1/2} \rbrace,
-  $$
+  $$\mathbb{E}[F(\mu_k) - F(\mu^\star)] \le \frac{8R^2}{h(k+1)^2} \mathrm{exp}\left(-\frac{k+1}{2}\sqrt{q}\right) + 2\bar{\sigma}^2 h \min\lbrace k, q^{-1/2} \rbrace,$$
 
   where $\bar{\sigma}^2 = 2\sigma^2 [(\zeta(T_0) + R)^2 + R^2]$, and
   $\min\lbrace k, q^{-1/2} \rbrace = k$ when $\ell = 0$. The first term is Thm A's accelerated

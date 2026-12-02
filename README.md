@@ -1,6 +1,6 @@
 # An Accelerated Proximal Gradient Method for Wasserstein Space
 
-Code and results for the experiments of the paper: BW-FISTA against FB-GVI for Gaussian
+Code and results for the experiments of the paper: `BW-FISTA` against `FB-GVI` for Gaussian
 variational inference.
 
 ---
@@ -14,7 +14,7 @@ handles the entropy with an exact proximal step, improving over the forward-back
 **FB-GVI** [1] both with deterministic and stochastic oracles.
 
 This repository contains:
-- BW-FISTA and FB-GVI for Gaussian VI, batched over runs, with exact or batch gradients;
+- `BW-FISTA` and `FB-GVI` for Gaussian VI, batched over runs, with exact or batch gradients;
 - the paper's two experiments, with their tuning protocol and theory checks;
 - the paper's runs and panels, rerun with one command.
 
@@ -45,7 +45,7 @@ $\mathrm{sym}(M) = (M + M^\top)/2$, for which $\sigma^2 = 2L^2$ and $\zeta(T) = 
 The experiments average it over a batch of $m$ draws, so $\sigma^2 = 2L^2/m$, and start from
 $\zeta(T_0) = \sqrt{d}$.
 
-The *theory step* is the step the theorems prescribe at the horizon $K$. With exact gradients it
+The *theory step* is the step the theorems prescribe at the horizon $K$. With exact gradients, it
 is $h = 1/L$, since Thm A's bound decreases in $h$. With batch gradients, it is the step that
 minimizes Thm B's bound at $k = K$ among those the theorem allows.
 
